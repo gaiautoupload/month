@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
-  "generatedAt": "2026-12-08T17:49:16",
+  "generatedAt": "2026-12-09T17:31:55",
   "strategyName": "月增 + 近5日最高價 > 60日均線 + Walk-forward共同點模型",
   "summary": {
     "completedMonths": 11,
@@ -829,9 +829,9 @@ window.DASHBOARD_DATA = {
     ]
   },
   "dataStatus": {
-    "asOfDate": "2026-12-08",
+    "asOfDate": "2026-12-09",
     "latestTradeDate": "2026-12-08",
-    "latestChipDate": "2026-12-08",
+    "latestChipDate": "2026-12-09",
     "latestRevenueMonth": "2026-10",
     "expectedRevenueMonth": "2026-10",
     "newMonthRevenueReady": true,
