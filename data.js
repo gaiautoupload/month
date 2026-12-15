@@ -1,13 +1,13 @@
 window.DASHBOARD_DATA = {
-  "generatedAt": "2026-12-14T17:34:07",
+  "generatedAt": "2026-12-15T21:45:27",
   "strategyName": "月增 + 近5日最高價 > 60日均線 + Walk-forward共同點模型",
   "summary": {
     "completedMonths": 11,
-    "completedReturnPct": 47.21,
-    "currentMonthReturnPct": 4.81,
-    "ytdMarkedReturnPct": 54.29,
+    "completedReturnPct": 58.88,
+    "currentMonthReturnPct": 2.47,
+    "ytdMarkedReturnPct": 62.8,
     "monthlyWinRatePct": 63.64,
-    "stockWinRatePct": 50.91,
+    "stockWinRatePct": 52.73,
     "currentPositions": 5
   },
   "monthlyHistory": [
@@ -20,10 +20,10 @@ window.DASHBOARD_DATA = {
     },
     {
       "month": "2026-02",
-      "returnPct": 3.58,
+      "returnPct": 6.61,
       "winner20Count": 1,
       "holdingCount": 5,
-      "winRatePct": 60.0
+      "winRatePct": 80.0
     },
     {
       "month": "2026-03",
@@ -34,7 +34,7 @@ window.DASHBOARD_DATA = {
     },
     {
       "month": "2026-04",
-      "returnPct": 33.78,
+      "returnPct": 35.78,
       "winner20Count": 5,
       "holdingCount": 5,
       "winRatePct": 100.0
@@ -62,21 +62,21 @@ window.DASHBOARD_DATA = {
     },
     {
       "month": "2026-08",
-      "returnPct": 18.77,
+      "returnPct": 16.58,
       "winner20Count": 4,
       "holdingCount": 5,
       "winRatePct": 80.0
     },
     {
       "month": "2026-09",
-      "returnPct": 15.87,
+      "returnPct": 17.76,
       "winner20Count": 2,
       "holdingCount": 5,
       "winRatePct": 40.0
     },
     {
       "month": "2026-10",
-      "returnPct": -13.64,
+      "returnPct": -10.56,
       "winner20Count": 1,
       "holdingCount": 5,
       "winRatePct": 0.0
@@ -99,7 +99,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-01-30",
       "returnPct": 36.46,
       "hit20": true,
-      "score": 1.401
+      "score": 1.444
     },
     {
       "month": "2026-01",
@@ -110,18 +110,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-01-30",
       "returnPct": -9.8,
       "hit20": false,
-      "score": 1.029
-    },
-    {
-      "month": "2026-01",
-      "stockId": "1342",
-      "name": "八貫",
-      "signalDate": "2026-01-12",
-      "entryPrice": 93.0,
-      "monthEndDate": "2026-01-30",
-      "returnPct": -0.06,
-      "hit20": false,
-      "score": 0.958
+      "score": 1.092
     },
     {
       "month": "2026-01",
@@ -132,7 +121,18 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-01-30",
       "returnPct": 32.95,
       "hit20": true,
-      "score": 0.806
+      "score": 0.994
+    },
+    {
+      "month": "2026-01",
+      "stockId": "1342",
+      "name": "八貫",
+      "signalDate": "2026-01-12",
+      "entryPrice": 93.0,
+      "monthEndDate": "2026-01-30",
+      "returnPct": -0.06,
+      "hit20": false,
+      "score": 0.879
     },
     {
       "month": "2026-01",
@@ -143,29 +143,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-01-30",
       "returnPct": 3.44,
       "hit20": false,
-      "score": 0.769
-    },
-    {
-      "month": "2026-02",
-      "stockId": "2486",
-      "name": "一詮",
-      "signalDate": "2026-02-10",
-      "entryPrice": 143.0,
-      "monthEndDate": "2026-02-26",
-      "returnPct": -2.48,
-      "hit20": false,
-      "score": 1.627
-    },
-    {
-      "month": "2026-02",
-      "stockId": "2383",
-      "name": "台光電",
-      "signalDate": "2026-02-10",
-      "entryPrice": 2080.0,
-      "monthEndDate": "2026-02-26",
-      "returnPct": 16.93,
-      "hit20": true,
-      "score": 1.256
+      "score": 0.737
     },
     {
       "month": "2026-02",
@@ -176,7 +154,40 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-02-26",
       "returnPct": 2.42,
       "hit20": false,
-      "score": 1.188
+      "score": 1.655
+    },
+    {
+      "month": "2026-02",
+      "stockId": "3167",
+      "name": "大量",
+      "signalDate": "2026-02-10",
+      "entryPrice": 261.0,
+      "monthEndDate": "2026-02-26",
+      "returnPct": 13.41,
+      "hit20": false,
+      "score": 1.553
+    },
+    {
+      "month": "2026-02",
+      "stockId": "2486",
+      "name": "一詮",
+      "signalDate": "2026-02-10",
+      "entryPrice": 143.0,
+      "monthEndDate": "2026-02-26",
+      "returnPct": -2.48,
+      "hit20": false,
+      "score": 1.543
+    },
+    {
+      "month": "2026-02",
+      "stockId": "2383",
+      "name": "台光電",
+      "signalDate": "2026-02-10",
+      "entryPrice": 2080.0,
+      "monthEndDate": "2026-02-26",
+      "returnPct": 16.93,
+      "hit20": true,
+      "score": 1.268
     },
     {
       "month": "2026-02",
@@ -187,18 +198,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-02-26",
       "returnPct": 2.74,
       "hit20": false,
-      "score": 1.145
-    },
-    {
-      "month": "2026-02",
-      "stockId": "2464",
-      "name": "盟立",
-      "signalDate": "2026-02-10",
-      "entryPrice": 75.7,
-      "monthEndDate": "2026-02-26",
-      "returnPct": -1.7,
-      "hit20": false,
-      "score": 1.08
+      "score": 1.151
     },
     {
       "month": "2026-03",
@@ -209,7 +209,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-03-31",
       "returnPct": 0.06,
       "hit20": false,
-      "score": 0.692
+      "score": 0.688
     },
     {
       "month": "2026-03",
@@ -220,7 +220,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-03-31",
       "returnPct": -0.97,
       "hit20": true,
-      "score": 0.204
+      "score": 0.207
     },
     {
       "month": "2026-03",
@@ -231,7 +231,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-03-31",
       "returnPct": -2.88,
       "hit20": false,
-      "score": 0.184
+      "score": 0.171
     },
     {
       "month": "2026-03",
@@ -242,7 +242,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-03-31",
       "returnPct": -8.37,
       "hit20": false,
-      "score": -0.002
+      "score": -0.004
     },
     {
       "month": "2026-03",
@@ -253,7 +253,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-03-31",
       "returnPct": 5.35,
       "hit20": false,
-      "score": -0.245
+      "score": -0.231
     },
     {
       "month": "2026-04",
@@ -264,18 +264,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-04-30",
       "returnPct": 48.07,
       "hit20": true,
-      "score": 2.424
-    },
-    {
-      "month": "2026-04",
-      "stockId": "2383",
-      "name": "台光電",
-      "signalDate": "2026-04-10",
-      "entryPrice": 3280.0,
-      "monthEndDate": "2026-04-30",
-      "returnPct": 38.19,
-      "hit20": true,
-      "score": 1.22
+      "score": 2.517
     },
     {
       "month": "2026-04",
@@ -286,7 +275,18 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-04-30",
       "returnPct": 49.48,
       "hit20": true,
-      "score": 1.195
+      "score": 1.212
+    },
+    {
+      "month": "2026-04",
+      "stockId": "2383",
+      "name": "台光電",
+      "signalDate": "2026-04-10",
+      "entryPrice": 3280.0,
+      "monthEndDate": "2026-04-30",
+      "returnPct": 38.19,
+      "hit20": true,
+      "score": 1.126
     },
     {
       "month": "2026-04",
@@ -297,18 +297,18 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-04-30",
       "returnPct": 10.52,
       "hit20": true,
-      "score": 0.975
+      "score": 0.934
     },
     {
       "month": "2026-04",
-      "stockId": "2368",
-      "name": "金像電",
+      "stockId": "3042",
+      "name": "晶技",
       "signalDate": "2026-04-10",
-      "entryPrice": 1130.0,
+      "entryPrice": 115.0,
       "monthEndDate": "2026-04-30",
-      "returnPct": 22.63,
+      "returnPct": 32.66,
       "hit20": true,
-      "score": 0.84
+      "score": 0.871
     },
     {
       "month": "2026-05",
@@ -319,7 +319,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-05-29",
       "returnPct": 13.67,
       "hit20": true,
-      "score": 1.44
+      "score": 1.441
     },
     {
       "month": "2026-05",
@@ -330,7 +330,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-05-29",
       "returnPct": 20.81,
       "hit20": true,
-      "score": 1.151
+      "score": 1.144
     },
     {
       "month": "2026-05",
@@ -341,7 +341,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-05-29",
       "returnPct": 69.03,
       "hit20": true,
-      "score": 1.111
+      "score": 1.097
     },
     {
       "month": "2026-05",
@@ -352,7 +352,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-05-29",
       "returnPct": -9.49,
       "hit20": false,
-      "score": 1.092
+      "score": 1.085
     },
     {
       "month": "2026-05",
@@ -363,7 +363,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-05-29",
       "returnPct": 13.91,
       "hit20": true,
-      "score": 0.848
+      "score": 0.855
     },
     {
       "month": "2026-06",
@@ -374,7 +374,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-06-30",
       "returnPct": 10.22,
       "hit20": true,
-      "score": 2.589
+      "score": 2.529
     },
     {
       "month": "2026-06",
@@ -385,7 +385,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-06-30",
       "returnPct": 1.98,
       "hit20": false,
-      "score": 1.56
+      "score": 1.549
     },
     {
       "month": "2026-06",
@@ -396,7 +396,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-06-30",
       "returnPct": 75.83,
       "hit20": true,
-      "score": 1.357
+      "score": 1.233
     },
     {
       "month": "2026-06",
@@ -407,7 +407,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-06-30",
       "returnPct": 70.21,
       "hit20": true,
-      "score": 0.921
+      "score": 1.038
     },
     {
       "month": "2026-06",
@@ -418,7 +418,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-06-30",
       "returnPct": 23.87,
       "hit20": true,
-      "score": 0.746
+      "score": 0.731
     },
     {
       "month": "2026-07",
@@ -429,7 +429,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-07-31",
       "returnPct": -55.6,
       "hit20": false,
-      "score": 3.871
+      "score": 3.908
     },
     {
       "month": "2026-07",
@@ -440,7 +440,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-07-31",
       "returnPct": -48.79,
       "hit20": false,
-      "score": 2.897
+      "score": 3.139
     },
     {
       "month": "2026-07",
@@ -451,7 +451,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-07-31",
       "returnPct": -37.18,
       "hit20": false,
-      "score": 2.81
+      "score": 2.859
     },
     {
       "month": "2026-07",
@@ -462,7 +462,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-07-31",
       "returnPct": -36.27,
       "hit20": true,
-      "score": 2.711
+      "score": 2.752
     },
     {
       "month": "2026-07",
@@ -473,7 +473,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-07-31",
       "returnPct": -21.96,
       "hit20": true,
-      "score": 2.411
+      "score": 2.45
     },
     {
       "month": "2026-08",
@@ -484,18 +484,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-08-31",
       "returnPct": 15.66,
       "hit20": true,
-      "score": 2.254
-    },
-    {
-      "month": "2026-08",
-      "stockId": "6213",
-      "name": "聯茂",
-      "signalDate": "2026-08-10",
-      "entryPrice": 424.0,
-      "monthEndDate": "2026-08-31",
-      "returnPct": 28.87,
-      "hit20": true,
-      "score": 2.1
+      "score": 2.264
     },
     {
       "month": "2026-08",
@@ -506,29 +495,40 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-08-31",
       "returnPct": 40.82,
       "hit20": true,
-      "score": 2.039
+      "score": 2.064
     },
     {
       "month": "2026-08",
-      "stockId": "3189",
-      "name": "景碩",
+      "stockId": "6213",
+      "name": "聯茂",
       "signalDate": "2026-08-10",
-      "entryPrice": 823.0,
+      "entryPrice": 424.0,
       "monthEndDate": "2026-08-31",
-      "returnPct": -0.87,
-      "hit20": false,
-      "score": 2.002
-    },
-    {
-      "month": "2026-08",
-      "stockId": "5351",
-      "name": "鈺創",
-      "signalDate": "2026-08-10",
-      "entryPrice": 107.5,
-      "monthEndDate": "2026-08-31",
-      "returnPct": 9.39,
+      "returnPct": 28.87,
       "hit20": true,
-      "score": 1.89
+      "score": 1.991
+    },
+    {
+      "month": "2026-08",
+      "stockId": "4973",
+      "name": "廣穎電通",
+      "signalDate": "2026-08-10",
+      "entryPrice": 160.0,
+      "monthEndDate": "2026-08-31",
+      "returnPct": -4.13,
+      "hit20": false,
+      "score": 1.753
+    },
+    {
+      "month": "2026-08",
+      "stockId": "3037",
+      "name": "欣興",
+      "signalDate": "2026-08-10",
+      "entryPrice": 979.0,
+      "monthEndDate": "2026-08-31",
+      "returnPct": 1.66,
+      "hit20": true,
+      "score": 1.749
     },
     {
       "month": "2026-09",
@@ -539,7 +539,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-09-30",
       "returnPct": 4.95,
       "hit20": true,
-      "score": 4.411
+      "score": 4.382
     },
     {
       "month": "2026-09",
@@ -550,7 +550,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-09-30",
       "returnPct": 124.56,
       "hit20": true,
-      "score": 3.099
+      "score": 3.18
     },
     {
       "month": "2026-09",
@@ -561,7 +561,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-09-30",
       "returnPct": -17.38,
       "hit20": false,
-      "score": 3.095
+      "score": 3.132
     },
     {
       "month": "2026-09",
@@ -572,18 +572,18 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-09-30",
       "returnPct": -11.86,
       "hit20": false,
-      "score": 2.821
+      "score": 2.808
     },
     {
       "month": "2026-09",
-      "stockId": "3406",
-      "name": "玉晶光",
+      "stockId": "6872",
+      "name": "浩宇生醫",
       "signalDate": "2026-09-10",
-      "entryPrice": 1120.0,
+      "entryPrice": 27.05,
       "monthEndDate": "2026-09-30",
-      "returnPct": -20.92,
+      "returnPct": -11.47,
       "hit20": false,
-      "score": 1.993
+      "score": 1.95
     },
     {
       "month": "2026-10",
@@ -594,18 +594,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-10-30",
       "returnPct": -0.38,
       "hit20": true,
-      "score": 2.968
-    },
-    {
-      "month": "2026-10",
-      "stockId": "6213",
-      "name": "聯茂",
-      "signalDate": "2026-10-12",
-      "entryPrice": 804.0,
-      "monthEndDate": "2026-10-30",
-      "returnPct": -14.93,
-      "hit20": false,
-      "score": 2.642
+      "score": 3.437
     },
     {
       "month": "2026-10",
@@ -616,7 +605,18 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-10-30",
       "returnPct": -24.96,
       "hit20": false,
-      "score": 2.591
+      "score": 2.606
+    },
+    {
+      "month": "2026-10",
+      "stockId": "6213",
+      "name": "聯茂",
+      "signalDate": "2026-10-12",
+      "entryPrice": 804.0,
+      "monthEndDate": "2026-10-30",
+      "returnPct": -14.93,
+      "hit20": false,
+      "score": 2.566
     },
     {
       "month": "2026-10",
@@ -627,18 +627,18 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-10-30",
       "returnPct": -11.54,
       "hit20": false,
-      "score": 2.367
+      "score": 2.411
     },
     {
       "month": "2026-10",
-      "stockId": "5228",
-      "name": "鈺鎧",
+      "stockId": "3605",
+      "name": "宏致",
       "signalDate": "2026-10-12",
-      "entryPrice": 63.0,
+      "entryPrice": 162.5,
       "monthEndDate": "2026-10-30",
-      "returnPct": -16.41,
+      "returnPct": -1.0,
       "hit20": false,
-      "score": 2.273
+      "score": 2.282
     },
     {
       "month": "2026-11",
@@ -649,7 +649,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-11-30",
       "returnPct": -38.74,
       "hit20": false,
-      "score": 3.506
+      "score": 3.568
     },
     {
       "month": "2026-11",
@@ -660,7 +660,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-11-30",
       "returnPct": -6.98,
       "hit20": false,
-      "score": 3.018
+      "score": 3.16
     },
     {
       "month": "2026-11",
@@ -671,7 +671,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-11-30",
       "returnPct": -23.4,
       "hit20": false,
-      "score": 2.647
+      "score": 2.736
     },
     {
       "month": "2026-11",
@@ -682,7 +682,7 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-11-30",
       "returnPct": -9.87,
       "hit20": true,
-      "score": 2.359
+      "score": 2.422
     },
     {
       "month": "2026-11",
@@ -693,14 +693,14 @@ window.DASHBOARD_DATA = {
       "monthEndDate": "2026-11-30",
       "returnPct": -16.99,
       "hit20": true,
-      "score": 2.314
+      "score": 2.379
     }
   ],
   "current": {
     "summary": {
-      "avgReturnPct": 4.81,
-      "winRatePct": 80.0,
-      "latestDate": "2026-12-14",
+      "avgReturnPct": 2.47,
+      "winRatePct": 60.0,
+      "latestDate": "2026-12-15",
       "count": 5,
       "pendingEntry": false,
       "closed": false,
@@ -723,9 +723,9 @@ window.DASHBOARD_DATA = {
           "投資控股",
           "基礎產業:資訊服務業"
         ],
-        "latestDate": "2026-12-14",
-        "latestClose": 186.0,
-        "returnPct": 20.39,
+        "latestDate": "2026-12-15",
+        "latestClose": 167.5,
+        "returnPct": 8.41,
         "peakDate": "2026-12-14",
         "peakPrice": 186.0,
         "peakReturnPct": 20.39
@@ -745,11 +745,12 @@ window.DASHBOARD_DATA = {
           "投資控股",
           "晶圓製程設備零組件",
           "檢測設備/服務",
-          "票券金融"
+          "票券金融",
+          "遊戲/數位內容"
         ],
-        "latestDate": "2026-12-14",
-        "latestClose": 43.0,
-        "returnPct": 3.49,
+        "latestDate": "2026-12-15",
+        "latestClose": 40.25,
+        "returnPct": -3.13,
         "peakDate": "2026-12-14",
         "peakPrice": 43.5,
         "peakReturnPct": 4.69
@@ -765,18 +766,19 @@ window.DASHBOARD_DATA = {
         "conceptTags": [
           "證券券商",
           "投資控股",
+          "票券金融",
           "網安/網路設備",
           "遊戲/數位內容",
           "雲端/數位平台",
           "系統整合/資服",
           "基礎產業:數位雲端"
         ],
-        "latestDate": "2026-12-14",
-        "latestClose": 457.5,
-        "returnPct": 6.03,
-        "peakDate": "2026-12-11",
-        "peakPrice": 460.0,
-        "peakReturnPct": 6.6
+        "latestDate": "2026-12-15",
+        "latestClose": 464.0,
+        "returnPct": 7.53,
+        "peakDate": "2026-12-15",
+        "peakPrice": 495.5,
+        "peakReturnPct": 14.83
       },
       {
         "rank": 4,
@@ -794,12 +796,12 @@ window.DASHBOARD_DATA = {
           "雲端/數位平台",
           "基礎產業:數位雲端"
         ],
-        "latestDate": "2026-12-14",
-        "latestClose": 327.5,
-        "returnPct": 0.77,
-        "peakDate": "2026-12-14",
-        "peakPrice": 327.5,
-        "peakReturnPct": 0.77
+        "latestDate": "2026-12-15",
+        "latestClose": 345.0,
+        "returnPct": 6.15,
+        "peakDate": "2026-12-15",
+        "peakPrice": 356.0,
+        "peakReturnPct": 9.54
       },
       {
         "rank": 5,
@@ -817,7 +819,7 @@ window.DASHBOARD_DATA = {
           "系統整合/資服",
           "基礎產業:數位雲端"
         ],
-        "latestDate": "2026-12-14",
+        "latestDate": "2026-12-15",
         "latestClose": 590.0,
         "returnPct": -6.65,
         "peakDate": "2026-12-11",
@@ -827,9 +829,9 @@ window.DASHBOARD_DATA = {
     ]
   },
   "dataStatus": {
-    "asOfDate": "2026-12-14",
-    "latestTradeDate": "2026-12-14",
-    "latestChipDate": "2026-12-14",
+    "asOfDate": "2026-12-15",
+    "latestTradeDate": "2026-12-15",
+    "latestChipDate": "2026-12-15",
     "latestRevenueMonth": "2026-11",
     "expectedRevenueMonth": "2026-11",
     "newMonthRevenueReady": true,
@@ -864,68 +866,68 @@ window.DASHBOARD_DATA = {
     },
     {
       "label": "2026-02",
-      "equity": 1.1663,
-      "returnPct": 3.58,
+      "equity": 1.2004,
+      "returnPct": 6.61,
       "kind": "completed"
     },
     {
       "label": "2026-03",
-      "equity": 1.1504,
+      "equity": 1.1841,
       "returnPct": -1.36,
       "kind": "completed"
     },
     {
       "label": "2026-04",
-      "equity": 1.5391,
-      "returnPct": 33.78,
+      "equity": 1.6078,
+      "returnPct": 35.78,
       "kind": "completed"
     },
     {
       "label": "2026-05",
-      "equity": 1.8714,
+      "equity": 1.9549,
       "returnPct": 21.59,
       "kind": "completed"
     },
     {
       "label": "2026-06",
-      "equity": 2.5529,
+      "equity": 2.6669,
       "returnPct": 36.42,
       "kind": "completed"
     },
     {
       "label": "2026-07",
-      "equity": 1.5328,
+      "equity": 1.6012,
       "returnPct": -39.96,
       "kind": "completed"
     },
     {
       "label": "2026-08",
-      "equity": 1.8205,
-      "returnPct": 18.77,
+      "equity": 1.8667,
+      "returnPct": 16.58,
       "kind": "completed"
     },
     {
       "label": "2026-09",
-      "equity": 2.1094,
-      "returnPct": 15.87,
+      "equity": 2.1982,
+      "returnPct": 17.76,
       "kind": "completed"
     },
     {
       "label": "2026-10",
-      "equity": 1.8217,
-      "returnPct": -13.64,
+      "equity": 1.9661,
+      "returnPct": -10.56,
       "kind": "completed"
     },
     {
       "label": "2026-11",
-      "equity": 1.4721,
+      "equity": 1.5888,
       "returnPct": -19.19,
       "kind": "completed"
     },
     {
-      "label": "Current 2026-12-14",
-      "equity": 1.5429,
-      "returnPct": 4.81,
+      "label": "Current 2026-12-15",
+      "equity": 1.628,
+      "returnPct": 2.47,
       "kind": "current"
     }
   ]
